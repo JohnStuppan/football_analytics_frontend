@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: 'http://localhost:8000',
+  baseURL: 'https://footballanalyticsbackend-production.up.railway.app',
 })
 
 export const getLeagues = () => api.get('/api/leagues')
